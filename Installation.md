@@ -24,7 +24,7 @@ Right now the official support status is that Windows is the only platform that 
 - Start Visual Studio 2022 and open the newly created folder
 - Wait for the project to load, then navigate to the toolbar "Project -> Configure Cache"
 - Navigate to the toolbar "Build -> Build All"
-- Artifacts can be found at "Novuscore/out/build/x64-debug/Bin
+- Artifacts can be found at "Novuscore/out/build/x64-debug/Bin"
 
 ## Optional
 ### Targets
